@@ -47,6 +47,7 @@ def home():
     <body style="font-family:Arial; margin:40px">
 
         <h1>My Personal Expense Tracker - Version 2</h1>
+        <p>Welcome! Manage your daily expenses easily.</p>
 
         <form method="post">
             <input name="name"
